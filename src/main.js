@@ -291,7 +291,7 @@ document.getElementById("reset").addEventListener("click", rack);
 // ------------------------------------------------------------------- render
 
 function drawTable() {
-  ctx.fillStyle = "#4a2c18";
+  ctx.fillStyle = "#6b2233"; // maroon rails
   ctx.fillRect(0, 0, W, H);
 
   const felt = ctx.createLinearGradient(0, 0, 0, H);
