@@ -291,12 +291,12 @@ document.getElementById("reset").addEventListener("click", rack);
 // ------------------------------------------------------------------- render
 
 function drawTable() {
-  ctx.fillStyle = "#6b2233"; // maroon rails
+  ctx.fillStyle = "#0d0d0f"; // black rails
   ctx.fillRect(0, 0, W, H);
 
   const felt = ctx.createLinearGradient(0, 0, 0, H);
-  felt.addColorStop(0, "#1c6ea8");
-  felt.addColorStop(1, "#12507c");
+  felt.addColorStop(0, "#c9a227");
+  felt.addColorStop(1, "#9c7c17");
   ctx.fillStyle = felt;
   ctx.fillRect(CUSHION, CUSHION, W - CUSHION * 2, H - CUSHION * 2);
 
