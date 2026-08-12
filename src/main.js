@@ -295,8 +295,8 @@ function drawTable() {
   ctx.fillRect(0, 0, W, H);
 
   const felt = ctx.createLinearGradient(0, 0, 0, H);
-  felt.addColorStop(0, "#17724a");
-  felt.addColorStop(1, "#0f5637");
+  felt.addColorStop(0, "#1c6ea8");
+  felt.addColorStop(1, "#12507c");
   ctx.fillStyle = felt;
   ctx.fillRect(CUSHION, CUSHION, W - CUSHION * 2, H - CUSHION * 2);
 
