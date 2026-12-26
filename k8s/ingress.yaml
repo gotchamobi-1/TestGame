@@ -1,0 +1,20 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: echo-check
+  annotations:
+    # The deploy runbook sets ingress class / host / TLS for the target cluster.
+    nginx.ingress.kubernetes.io/ssl-redirect: "true"
+spec:
+  ingressClassName: nginx
+  rules:
+    - host: ${INGRESS_HOST} # filled by the deploy runbook
+      http:
+        paths:
+          - path: /echo-check
+            pathType: Prefix
+            backend:
+              service:
+                name: echo-check
+                port:
+                  number: 8211
